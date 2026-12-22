@@ -6,7 +6,7 @@
 // @author       betterer
 // @match        *://*.bilibili.com/*
 // @icon         https://i0.hdslb.com/bfs/garb/item/1127259479f9d680a8fe8f2bcf7361bad409bc97.png
-// @license      MIT
+// @license      MITNC-1.0
 // @grant        none
 // @run-at       document-start
 // ==/UserScript==
